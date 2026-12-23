@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+.wrangler/
+node_modules/
+raw-photos/

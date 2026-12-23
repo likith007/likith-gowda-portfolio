@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Likith Gowda monogram frame">
+  <defs>
+    <radialGradient id="obsidianGlow" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#1D1B18"/>
+      <stop offset="55%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#08080A"/>
+    </radialGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4B483" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#E8CFA4" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#D4B483" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#obsidianGlow)"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="url(#goldLine)" stroke-width="1.5"/>
+  <circle cx="400" cy="435" r="140" fill="none" stroke="#D4B483" stroke-opacity="0.24" stroke-width="1.2"/>
+  <circle cx="400" cy="435" r="118" fill="none" stroke="#D4B483" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="400" y="458" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="84" letter-spacing="10" fill="#E8CFA4" fill-opacity="0.92">LG</text>
+  <line x1="330" y1="628" x2="470" y2="628" stroke="#D4B483" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="400" y="672" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif"
+        font-size="18" letter-spacing="5" fill="#B5AEA1">LIKITH GOWDA</text>
+  <text x="400" y="706" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif"
+        font-size="14" letter-spacing="3" fill="#7C766C">BENGALURU · INDIA</text>
+</svg>
